@@ -1,0 +1,365 @@
+
+/* =========================================================
+   TRAINX — GLOBAL THEME
+   Dark / Gen-Z / Modern Fitness
+========================================================= */
+
+.stApp {
+  background-color: #0B0D0F;
+  color: #F5F5F5;
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+  background-color: #111417;
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+
+/* =========================================================
+   LAYOUT
+========================================================= */
+
+.block-container {
+  padding: 50px 3rem !important;
+  max-width: 750px !important;
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+button,
+.stButton button,
+.stDownloadButton button,
+.MuiBox-root button {
+  background-color: #181C1F !important;
+  color: #F5F5F5 !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 0 !important;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.15s ease,
+    box-shadow 0.2s ease !important;
+}
+
+/* Hover */
+button:hover,
+.stButton button:hover,
+.stDownloadButton button:hover,
+.MuiBox-root button:hover {
+  background-color: #1F2428 !important;
+  border-color: rgba(190, 255, 72, 0.45) !important;
+
+  box-shadow: 0 0 18px rgba(190, 255, 72, 0.08) !important;
+
+  transform: translateY(-1px);
+}
+
+/* Active */
+button:active,
+.stButton button:active,
+.stDownloadButton button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================================
+   PRIMARY BUTTONS
+   Streamlit primary buttons get the TrainX accent
+========================================================= */
+
+.stButton button[kind="primary"] {
+  background-color: #BEFF48 !important;
+  color: #0B0D0F !important;
+
+  border-color: #BEFF48 !important;
+  font-weight: 600 !important;
+}
+
+.stButton button[kind="primary"]:hover {
+  background-color: #C9FF68 !important;
+  border-color: #C9FF68 !important;
+
+  box-shadow: 0 0 22px rgba(190, 255, 72, 0.20) !important;
+}
+
+
+/* =========================================================
+   INPUTS & TEXT ELEMENTS
+========================================================= */
+
+input,
+textarea,
+p,
+li,
+code,
+[data-testid="stSelectbox"] > div > div,
+[data-baseweb="select"] > div,
+[data-baseweb="popover"] ul,
+[data-baseweb="menu"] {
+  border-radius: 0 !important;
+}
+
+/* Text inputs */
+input,
+textarea {
+  background-color: #14181B !important;
+  color: #F5F5F5 !important;
+}
+
+input:focus,
+textarea:focus {
+  border-color: rgba(190, 255, 72, 0.65) !important;
+  box-shadow: 0 0 0 1px rgba(190, 255, 72, 0.25) !important;
+}
+
+
+/* =========================================================
+   METRICS
+========================================================= */
+
+[data-testid="stMetric"] {
+  background-color: #14181B;
+
+  border: 1px solid rgba(255, 255, 255, 0.07);
+
+  padding: 1rem 1.2rem;
+  border-radius: 0;
+}
+
+[data-testid="stMetric"] div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+[data-testid="stMetricValue"] {
+  font-size: 1.5rem !important;
+  font-weight: 500 !important;
+  color: #BEFF48 !important;
+}
+
+[data-testid="stMetricLabel"] {
+  font-size: 15px !important;
+  opacity: 0.6;
+}
+
+[data-testid="stMetric"] div label p {
+  font-size: 16px !important;
+}
+
+
+/* =========================================================
+   CONTAINERS / CARDS
+========================================================= */
+
+.stContainer,
+.stExpander,
+.stTabs,
+.stColumns,
+.stPopover,
+.stAlertContainer,
+.stStatusContainer,
+.stMetric,
+.stTable,
+.stDataFrame,
+.stForm,
+.stSelectbox,
+[data-baseweb="select"] > div,
+[data-testid="stForm"],
+[data-testid="stMetric"],
+[data-testid="stNumberInputContainer"],
+[data-testid="stDataFrameColumnMenu"],
+[data-testid="stHeadingWithActionElements"],
+[data-testid="stCaptionContainer"] p,
+[data-testid="stAlertContentInfo"] p,
+[data-testid="stSidebarNavLink"],
+[data-testid="stMarkdownContainer"] h3,
+[data-baseweb="popover"],
+[data-baseweb="menu"],
+div[role="menu"],
+div[role="menuitem"] {
+  border-radius: 0 !important;
+}
+
+
+/* =========================================================
+   DATAFRAME
+========================================================= */
+
+.stDataFrame,
+.stDataFrame div,
+.stDataFrameGlideDataEditor {
+  border-radius: 0 !important;
+}
+
+
+/* =========================================================
+   INTERACTIVE ELEMENTS
+========================================================= */
+
+.stTextInput,
+.stTextArea,
+.stNumberInput,
+.stSlider,
+.stMultiselect,
+.stRadio,
+.stCheckbox,
+.stToggle,
+.stFileUploader,
+.stColorPicker,
+.stDateInput,
+.stTimeInput,
+.stCameraInput,
+[data-testid="stTextInput"] > div,
+[data-testid="stButton"] button,
+[data-testid="stBaseButton-secondaryFormSubmit"],
+[data-testid="stStatusWidget"] {
+  border-radius: 0 !important;
+}
+
+
+/* =========================================================
+   SELECTBOX / DROPDOWN
+========================================================= */
+
+[data-baseweb="select"] > div {
+  background-color: #14181B !important;
+  color: #F5F5F5 !important;
+}
+
+[data-baseweb="select"] > div:hover {
+  border-color: rgba(190, 255, 72, 0.45) !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="menu"],
+div[role="menu"] {
+  background-color: #15191C !important;
+  color: #F5F5F5 !important;
+}
+
+div[role="option"]:hover {
+  background-color: rgba(190, 255, 72, 0.10) !important;
+}
+
+
+/* =========================================================
+   CHECKBOX / RADIO / TOGGLE
+========================================================= */
+
+[data-testid="stCheckbox"] label:hover,
+[data-testid="stRadio"] label:hover,
+[data-testid="stToggle"] label:hover {
+  color: #BEFF48 !important;
+}
+
+
+/* =========================================================
+   FILE UPLOADER
+========================================================= */
+
+[data-testid="stFileUploader"] {
+  background-color: #14181B !important;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+  color: #F5F5F5 !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] {
+  color: #8F979D !important;
+}
+
+[data-testid="stSidebarNavLink"]:hover {
+  background-color: rgba(190, 255, 72, 0.08) !important;
+}
+
+
+/* =========================================================
+   DIVIDERS
+========================================================= */
+
+hr {
+  border-color: rgba(255, 255, 255, 0.07) !important;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+a {
+  color: #BEFF48 !important;
+}
+
+a:hover {
+  color: #D2FF8C !important;
+}
+
+
+/* =========================================================
+   MARKDOWN
+========================================================= */
+
+[data-testid="stMarkdownContainer"] strong {
+  color: #FFFFFF !important;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.stForm {
+  margin-top: 2rem !important;
+
+  padding: 1.5rem 1rem !important;
+
+  background-color: #14181B !important;
+
+  color: #F5F5F5;
+}
+
+
+/* =========================================================
+   ALERTS / STATUS
+========================================================= */
+
+[data-testid="stAlertContentInfo"] {
+  background-color: #15191C !important;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0D0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #292F33;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BEFF48;
+}
